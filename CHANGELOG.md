@@ -9,6 +9,15 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- TLS now uses tonic's `tls-aws-lc` feature, and `aws-lc-rs` is installed as the rustls process default, instead of `ring` (rustls 0.23.48 deprecated `ring`: no post-quantum key exchange).
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
+### Removed
+
+- Dropped unused dependencies: `armature-log`, `futures`, `parking_lot`, `serde`, `serde_json`, `tonic-build` (build).
+
 ## [0.3.0] - 2026-10-17
 
 ### Changed
