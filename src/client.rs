@@ -44,7 +44,7 @@ fn configure_endpoint(endpoint: Endpoint, config: &GrpcClientConfig) -> Result<E
 }
 
 /// Apply this config's TLS settings (if any) to an `Endpoint`. TLS support is
-/// always compiled in (`tonic`'s `tls-ring` feature is enabled unconditionally
+/// always compiled in (`tonic`'s `tls-aws-lc` feature is enabled unconditionally
 /// in this crate's `Cargo.toml`), so this simply no-ops when `config.tls` is
 /// `None`.
 fn apply_tls(endpoint: Endpoint, config: &GrpcClientConfig) -> Result<Endpoint> {

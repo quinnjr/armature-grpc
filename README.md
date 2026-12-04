@@ -17,7 +17,7 @@ gRPC server and client support for the Armature framework.
   automatically-applied pipeline — call `Interceptor::intercept` yourself where
   you want them to run.
 - **TLS** - Secure client and server connections with rustls (`tonic`'s
-  `tls-ring` feature), configured via `GrpcClientTlsConfig` / `GrpcServerTlsConfig`
+  `tls-aws-lc` feature), configured via `GrpcClientTlsConfig` / `GrpcServerTlsConfig`
 - **Retry** - *Opt-in*: `GrpcClientConfig::retry_enabled` / `max_retry_attempts`
   do nothing on their own. Retry only happens for calls explicitly wrapped in
   `GrpcChannel::call_with_retry` (see below) — there is no automatic retry.

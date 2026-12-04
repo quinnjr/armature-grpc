@@ -6,7 +6,7 @@ use std::time::Duration;
 use crate::error::GrpcError;
 
 /// TLS configuration for the gRPC server (rustls-backed, via tonic's
-/// `tls-ring` feature — no OpenSSL/native-tls).
+/// `tls-aws-lc` feature — no OpenSSL/native-tls).
 #[derive(Clone)]
 pub struct GrpcServerTlsConfig {
     /// PEM-encoded server certificate chain.
@@ -67,7 +67,7 @@ impl GrpcServerTlsConfig {
 }
 
 /// TLS configuration for the gRPC client (rustls-backed, via tonic's
-/// `tls-ring` feature — no OpenSSL/native-tls).
+/// `tls-aws-lc` feature — no OpenSSL/native-tls).
 #[derive(Clone, Default)]
 pub struct GrpcClientTlsConfig {
     /// PEM-encoded CA certificate(s) used to verify the server's certificate.
