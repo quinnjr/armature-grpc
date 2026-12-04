@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-04
+
 ### Changed
 
 - TLS now uses tonic's `tls-aws-lc` feature, and `aws-lc-rs` is installed as the rustls process default, instead of `ring` (rustls 0.23.48 deprecated `ring`: no post-quantum key exchange).
